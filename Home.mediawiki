@@ -4,4 +4,4 @@ Welcome to the The-Journal-of-Blockchain wiki!
 * [[How to install Ethereum on ubuntu 16.04]]
 * [[How to install Hyperledger Fabric on ubuntu 16.04]]
 * [[How to install IPFS Prebuild-Package on ubuntu 16.04]]
-* [https://gist.github.com/tonycai | code stuf]
+* [https://gist.github.com/tonycai code stuff]
